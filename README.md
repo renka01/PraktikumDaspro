@@ -1,1 +1,2 @@
-Hello GitHub, ini adalah repository pertama sayaaaaaassss
+Hi,Im Renka.
+Student Of Politeknik Negeri Malang
